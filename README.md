@@ -18,6 +18,7 @@
 
 | Project | What it shows |
 |---|---|
+| [Multi-University Helpdesk RAG](https://github.com/Hammad-Ahmed-hk/Multi-University-Helpdesk-RAG) | Semantic search over UAJK and NUST information, with source links, in a Streamlit app |
 | [YOLOv8 Object Detection](https://github.com/Hammad-Ahmed-hk/yolov8-object-detection) | Real-time detection from webcam, image and video in a Streamlit app |
 | [Sign Language Recognition](https://github.com/Hammad-Ahmed-hk/Sign-Language-Recognition) | Webcam hand-sign recognition: MediaPipe landmarks and a Random Forest |
 | [Credit Card Fraud Detection](https://github.com/Hammad-Ahmed-hk/credit-card-fraud-detection) | Classification on highly imbalanced data |
